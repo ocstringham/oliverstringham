@@ -2,14 +2,15 @@
 action_label: More about me &rarr;
 action_link: /about
 action_type: text
-description: I am a Data Scientist and Scientific Researcher who is interested in using data and code to solve problems. I am currently a Research Scientist at Rutgers University in the Department of Ecology, Evolution, and Natural Resources. 
+# TODO: replace with final research statement (also on Research + About pages)
+description: My research focuses on the wildlife trade, biological invasions, and biodiversity conservation. I develop environmental DNA and data-driven tools to detect species at risk and the species that put ecosystems at risk. I am a Research Scientist at Rutgers University.
 image_left: true
 images:
 - /img/IMG_7351.JPG
 image_shape: rounded
 show_action_link: true
 show_social_links: true
-subtitle: "Data Scientist | Research Scientist"
+subtitle: "Wildlife Trade · Environmental DNA · Conservation & Biosecurity"
 text_align_left: false
 title: Oliver C. Stringham
 type: home

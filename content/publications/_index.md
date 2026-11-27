@@ -1,7 +1,7 @@
 ---
 title: Research Publications
 description: |
-  My publications and reports, each linked with accompanying PDFs, preprints, and/or news pieces. See my [CV](../resume-cv/#cv) for full list of publications and see [here](/research) for  my Research Themes. 
+  Publications and reports with PDFs, preprints, and news coverage where available. See my [CV](/resume-cv/) for a full list and my [Research](/research) page for themes and current initiatives.
 author: "Oliver C. Stringham"
 show_post_thumbnail: true
 thumbnail_left: true # for list-sidebar only
@@ -33,3 +33,29 @@ cascade:
     text_link_url: /publication/
     show_sidebar_adunit: false # show ad container
 ---
+
+## Selected publications
+
+### Wildlife trade
+
+- [**A guide to using the Internet to monitor and quantify the wildlife trade**](/publications/guide-to-using-internet-to-study-wildlife-trade/)<br>
+  **Stringham OC**, et al. (2020) · *Conservation Biology*
+- [**Reptile smuggling is predicted by trends in the legal exotic pet trade**](/publications/australian-reptile-smuggling-predicted-by-legal-trade/)<br>
+  **Stringham OC**, et al. (2021) · *Conservation Letters*
+- [**The dark web trades wildlife, but mostly for use as drugs**](/publications/dark-web-trades-wildlife-mostly-drugs/)<br>
+  **Stringham OC**, et al. (2023) · *People and Nature*
+- [**The pet trade of native species outside of their natural distributions within Australia is a biosecurity risk**](/publications/pet-trade-native-species-outside-distributions-australia/)<br>
+  Toomes A\*, **Stringham OC\***, et al. (2025) · *Conservation Science and Practice* · \*co-first authors
+- [**Scale of unregulated international trade in Australian reptiles and amphibians**](/publications/scale-unregulated-trade-australian-reptiles-amphibians/)<br>
+  Chekunov S, **Stringham OC**, et al. (2024) · *Conservation Biology*
+- [**Weed wide web: characterising illegal online trade of invasive plants in Australia**](/publications/weed-wide-web-invasive-plant-trade/)<br>
+  Maher J, **Stringham OC**, et al. (2023) · *NeoBiota*
+- [**The magnitude of legal wildlife trade and implications for species survival**](/publications/magnitude-legal-wildlife-trade-species-survival/)<br>
+  Marshall BM, et al., incl. **Stringham OC** (2025) · *PNAS*
+
+### Environmental DNA
+
+- [**Using surface environmental DNA to assess arthropod biodiversity within a forested ecosystem**](/publications/surface-edna-arthropod-biodiversity-forest/)<br>
+  Allen MC, et al., incl. **Stringham OC** (2023) · *Environmental DNA*
+- [**Can environmental DNA be used within pest insect agricultural biosecurity? Detecting khapra beetle within stored rice**](/publications/edna-khapra-beetle-stored-rice/)<br>
+  Vastano AR, et al., incl. **Stringham OC** (2024) · *Environmental DNA*

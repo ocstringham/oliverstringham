@@ -39,7 +39,7 @@ links:
   url: https://biodiversityresearch.org/press-release-wildlife-trade/
 ---
 
-![](featured.jfif)
+![](featured.png)
 
 ## Abstract
 

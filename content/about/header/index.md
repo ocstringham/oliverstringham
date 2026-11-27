@@ -3,17 +3,20 @@
 text_align_right: false
 show_title_as_headline: false
 headline: |
-  Hi, I'm Oliver. 
+  Wildlife trade, eDNA, and biodiversity
 ---
 
 <!-- this is a subheadline -->
 
 
-I'm a Research Scientist in Rutgers University's Department of Ecology, Evolution, and Natural Resources and the Rutgers Climate and Energy Institute. I study wildlife trade, biological invasions, and conservation biology, applying quantitative and statistical methods, data science, GIS, and environmental DNA techniques to help detect and prevent species declines. Learn more about my [research interests](/research) and [publications](/publications). See my [blog](/blog) for coding tutorials and visualizations. 
+<!-- TODO: replace first paragraph with final research statement -->
+My research focuses on the wildlife trade, biological invasions, and biodiversity conservation. I develop environmental DNA and data-driven tools to detect species at risk and the species that put ecosystems at risk. I am a Research Scientist in Rutgers University's Department of Ecology, Evolution, and Natural Resources.
 
-I've co-authored 35 peer-reviewed publications, mentor PhD and undergraduate students, and serve as a peer reviewer for conservation and ecology journals. In 2024, I was part of the 2nd place team in the XPrize Rainforest Competition.
+My work combines large-scale trade data, online monitoring, environmental DNA, and statistical modelling. I have co-authored 35 peer-reviewed publications. I am currently building a continuous online wildlife trade monitoring program and developing molecular tools to trace where traded wildlife comes from. Read more about my [research](/research) and [publications](/publications).
 
-Thanks for taking the time to view my website &#128512;. Please [contact](/contact) or [email](mailto:oliverstringham@gmail.com) me with any questions or comments. 
+I have co-supervised four PhD students and seven honours and undergraduate researchers, and I serve as a peer reviewer for conservation and ecology journals. In 2024, I was part of the 2nd-place team in the XPRIZE Rainforest competition.
+
+Please [get in touch](/contact) or [email me](mailto:oliverstringham@gmail.com) about research, collaborations, or student opportunities.
 
 
 <i class="fas fa-briefcase pr2"></i>Research Scientist  &#8729;

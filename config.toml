@@ -30,10 +30,10 @@ enableEmoji = true
 [params]
   orgName = "Oliver C. Stringham"
   orgLocal = ""
-  description = "Personal website of Oliver C. Stringham"
+  description = "Oliver C. Stringham: research on the wildlife trade, environmental DNA, conservation, and biosecurity"
   favicon = "/img/chameleon.ico"
   logo = "/img/chameleon.ico"
-  mainSections = ["blog", "publications", "research"]
+  mainSections = ["research", "publications", "blog"]
   navallcaps = true
   # show/hide social icons in site header & footer
   # configure social icons and links below in [[params.social]]
@@ -70,7 +70,7 @@ enableEmoji = true
 
   # Configuration of https://utteranc.es/ for comments
   [params.utterances]
-    use_utterances = true
+    use_utterances = false # was posting comments to the theme author's repo (apreshill/apero)
     repo_name = "apreshill/apero"
     issue_term = "pathname" # url, pathname, or title
     theme = "boxy-light"
@@ -122,13 +122,13 @@ enableEmoji = true
     url = "/about/"
     weight = 1
   [[menu.header]]
-    name = "Blog"
-    title = "Blog"
+    name = "Code & Tutorials"
+    title = "Data science tutorials and visualizations"
     url = "/blog/"
-    weight = 2
+    weight = 7
   [[menu.header]]
     name = "Research"
-    title = "Project Themes"
+    title = "Research program and current initiatives"
     url = "/research/"
     weight = 3
   # [[menu.header]]
@@ -142,10 +142,10 @@ enableEmoji = true
     url = "/publications/"
     weight = 4
   [[menu.header]]
-    name = "Resume & CV"
-    title = "Resume & CV"
+    name = "CV"
+    title = "Curriculum Vitae"
     url = "/resume-cv/"
-    weight = 5
+    weight = 6
 
     
   # Configure footer  

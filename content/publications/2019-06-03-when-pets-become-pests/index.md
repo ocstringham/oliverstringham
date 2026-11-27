@@ -22,7 +22,7 @@ links:
 - icon: file-pdf
   icon_pack: fas
   name: PDF
-  url: hhttps://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/fee.2059
+  url: https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/fee.2059
 - icon: doi
   icon_pack: ai
   name: Publication
