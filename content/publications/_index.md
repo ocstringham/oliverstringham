@@ -55,6 +55,14 @@ cascade:
 
 ### Environmental DNA
 
+- **Improved monitoring of a protected burrowing lizard**<br>
+  **Stringham OC**, Kyle K, Lockwood JL · *in preparation*
+- **Environmental DNA–based monitoring reveals minimal tidal influence on fish biodiversity in a salt marsh estuary**<br>
+  Dickey S, **Stringham OC**, et al. · *in review*, *Estuaries and Coasts*
+- **Environmental DNA shows complementary snapshots of estuarine fish assemblages to traditional survey methods**<br>
+  Dickey S, **Stringham OC**, et al. · *in review*
+- **Early detection and eradication evaluation of a non-native pond mussel in North America using environmental DNA**<br>
+  Hernandez MF, et al., incl. **Stringham OC** · *in preparation*
 - [**Using surface environmental DNA to assess arthropod biodiversity within a forested ecosystem**](/publications/surface-edna-arthropod-biodiversity-forest/)<br>
   Allen MC, et al., incl. **Stringham OC** (2023) · *Environmental DNA*
 - [**Can environmental DNA be used within pest insect agricultural biosecurity? Detecting khapra beetle within stored rice**](/publications/edna-khapra-beetle-stored-rice/)<br>
